@@ -1,0 +1,43 @@
+import java.util.Scanner;
+public class Main
+
+{
+    public static void main(String[] args){
+        Scanner input = new Scanner(System.in);
+        Scanner input1 = new Scanner(System.in);
+        System.out.println("What's your name: ");
+        String name = input.nextLine();
+        
+        System.out.print("From: "); 
+        System.out.println("Bill Smith"); 
+        System.out.println("Address: Del Computer, Blog 13"); 
+        System.out.println("Date: April 12,2005"); 
+        System.out.println(); 
+        System.out.println("To: " + name);
+        System.out.println(); 
+        System.out.println("Message: Help! l'm trapped inside a computer!");
+        System.out.println();
+        
+        System.out.println("Write a response: ");
+        String response = input.nextLine();       
+        
+        
+        System.out.println(); 
+        System.out.print("From: "); 
+        System.out.println(name); 
+        System.out.println("Address: Windows Computer"); 
+        System.out.println("Date: April 13,2005"); 
+        System.out.println(); 
+        System.out.println("To: Bill Smith");
+        System.out.println(); 
+        System.out.println("Message: " + response);
+        System.out.println();
+        
+        
+        
+        
+
+        
+
+    }
+}
